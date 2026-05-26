@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: parcial-template
+  datasource:
+    url: jdbc:postgresql://localhost:5432/magic_wand
+    username: postgres
+    password: postgres
+
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
